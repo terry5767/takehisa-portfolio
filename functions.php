@@ -1,0 +1,69 @@
+<?php
+function portfolio_setup() {
+    register_nav_menus(
+        [
+            // 山田接骨院のヘッダーメニュー用ナビゲーションメニュー
+            'header-nav' => 'ヘッダーナビゲーション',
+        ]
+    ); 
+}
+add_action('after_setup_theme', 'portfolio_setup');
+
+
+// 山田接骨院用widgetエリア
+function corporate_yamada_sekkotsuin_widgets_init() {
+    register_sidebar( [
+        'name'          => 'コーポレートサイト山田接骨院のフッター',
+        'id'            => 'footer-yamada',
+        'description'   => 'コーポレートサイト山田接骨院のフッターに表示するウィジェットを追加します。',
+        'before_widget' => '<sectiom id="%1$s" class="widget %2$s">',
+        'after_widget'  => '</section>',
+        'before_title'  => '<h2 class="widget-title">',
+        'after_title'   => '</h2>',
+    ]);
+
+    register_sidebar( [
+        'name'          => '山田接骨院のアクセスマップ',
+        'id'            => 'access-map-yamada',
+        'description'   => 'アクセスマップコンテンツ用のウィジェットエリア。mapの埋め込みに使用します。',
+        'before_widget' => '<section id="%1$s" class="widget %2$s access-map-widget">',
+        'after_widget'  => '</section>',
+        'before_title'  => '<h2 class="widget-title access-map-title">',
+        'after_title'   => '</h2>',
+    ]);
+}
+add_action( 'widgets_init', 'corporate_yamada_sekkotsuin_widgets_init' );
+
+
+function enqueue_scripts() {
+    // 共通スタイル
+    wp_enqueue_style(
+        'main-style',
+        get_template_directory_uri() . '/style.css'
+    );
+
+    // 山田接骨院専用ページスタイル
+    if ( is_page('corporate-yamada-sekkotsuin') ) {
+        wp_enqueue_style(
+            'corporate-yamada-style',
+            get_template_directory_uri() . '/assets/corporate-yamada-sekkotsuin/css/style.css',
+        );
+    }
+
+    // 親ページと子ページをまとめて条件分岐する場合
+    // global $post;
+    // $ancestor_id = $post->post_parent;
+
+    // if ($ancestor_id == 123 /* corporate-yamada-sekkotsuin のページID */ || is_page('corporate-yamada-sekkotsuin')) {
+           // wp_enqueue_style('corporate-yamada-style', get_template_directory_uri() . '/assets/corporate-yamada-sekkotsuin/css/style.css');
+    // }
+
+    wp_enqueue_script(
+        'menu-toggle',
+        get_template_directory_uri() . '/assets/corporate-yamada-sekkotsuin/js/humberger-toggle.js',
+        array(),
+        '1.0.0',
+        true // フッターで読み込む
+    );
+}
+add_action( 'wp_enqueue_scripts', 'enqueue_scripts' );
