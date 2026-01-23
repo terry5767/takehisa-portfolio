@@ -65,6 +65,14 @@ function enqueue_scripts() {
         );
     }
 
+    // 浮遊スピーカーLP専用スタイル
+    if ( is_page_template('page-floating-speaker.php') || is_page('floating-speaker') ) {
+        wp_enqueue_style(
+            'floating-speaker-style',
+            get_template_directory_uri() . '/assets/floating-speaker/css/style.css',
+        );
+    }
+
     // 親ページと子ページをまとめて条件分岐する場合
     // global $post;
     // $ancestor_id = $post->post_parent;
