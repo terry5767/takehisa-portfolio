@@ -8,100 +8,172 @@ Author: Richard Clark - http://richclarkdesign.com
 Twitter: @rich_clark
 */
 
-html, body, div, span, object, iframe,
-h1, h2, h3, h4, h5, h6, p, blockquote, pre,
-abbr, address, cite, code,
-del, dfn, em, img, ins, kbd, q, samp,
-small, strong, sub, sup, var,
-b, i,
-dl, dt, dd, ol, ul, li,
-fieldset, form, label, legend,
-table, caption, tbody, tfoot, thead, tr, th, td,
-article, aside, canvas, details, figcaption, figure,
-footer, header, hgroup, menu, nav, section, summary,
-time, mark, audio, video {
-    margin:0;
-    padding:0;
-    border:0;
-    outline:0;
-    font-size:100%;
-    vertical-align:baseline;
-    background:transparent;
+html,
+body,
+div,
+span,
+object,
+iframe,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p,
+blockquote,
+pre,
+abbr,
+address,
+cite,
+code,
+del,
+dfn,
+em,
+img,
+ins,
+kbd,
+q,
+samp,
+small,
+strong,
+sub,
+sup,
+var,
+b,
+i,
+dl,
+dt,
+dd,
+ol,
+ul,
+li,
+fieldset,
+form,
+label,
+legend,
+table,
+caption,
+tbody,
+tfoot,
+thead,
+tr,
+th,
+td,
+article,
+aside,
+canvas,
+details,
+figcaption,
+figure,
+footer,
+header,
+hgroup,
+menu,
+nav,
+section,
+summary,
+time,
+mark,
+audio,
+video {
+    margin: 0;
+    padding: 0;
+    border: 0;
+    outline: 0;
+    font-size: 100%;
+    vertical-align: baseline;
+    background: transparent;
 }
 
 body {
-    line-height:1;
+    line-height: 1;
 }
 
-article,aside,details,figcaption,figure,
-footer,header,hgroup,menu,nav,section {
-    display:block;
+article,
+aside,
+details,
+figcaption,
+figure,
+footer,
+header,
+hgroup,
+menu,
+nav,
+section {
+    display: block;
 }
 
 nav ul {
-    list-style:none;
+    list-style: none;
 }
 
-blockquote, q {
-    quotes:none;
+blockquote,
+q {
+    quotes: none;
 }
 
-blockquote:before, blockquote:after,
-q:before, q:after {
-    content:'';
-    content:none;
+blockquote:before,
+blockquote:after,
+q:before,
+q:after {
+    content: '';
+    content: none;
 }
 
 a {
-    margin:0;
-    padding:0;
-    font-size:100%;
-    vertical-align:baseline;
-    background:transparent;
+    margin: 0;
+    padding: 0;
+    font-size: 100%;
+    vertical-align: baseline;
+    background: transparent;
 }
 
 /* change colours to suit your needs */
 ins {
-    background-color:#ff9;
-    color:#000;
-    text-decoration:none;
+    background-color: #ff9;
+    color: #000;
+    text-decoration: none;
 }
 
 /* change colours to suit your needs */
 mark {
-    background-color:#ff9;
-    color:#000;
-    font-style:italic;
-    font-weight:bold;
+    background-color: #ff9;
+    color: #000;
+    font-style: italic;
+    font-weight: bold;
 }
 
 del {
     text-decoration: line-through;
 }
 
-abbr[title], dfn[title] {
-    border-bottom:1px dotted;
-    cursor:help;
+abbr[title],
+dfn[title] {
+    border-bottom: 1px dotted;
+    cursor: help;
 }
 
 table {
-    border-collapse:collapse;
-    border-spacing:0;
+    border-collapse: collapse;
+    border-spacing: 0;
 }
 
 /* change border colour to suit your needs */
 hr {
-    display:block;
-    height:1px;
-    border:0;  
-    border-top:1px solid #cccccc;
-    margin:1em 0;
-    padding:0;
+    display: block;
+    height: 1px;
+    border: 0;
+    border-top: 1px solid #cccccc;
+    margin: 1em 0;
+    padding: 0;
 }
 
-input, select {
-    vertical-align:middle;
+input,
+select {
+    vertical-align: middle;
 }
+
 /*----- RESET CSS END -----*/
 
 
@@ -119,7 +191,7 @@ html {
 }
 
 body {
-    color:  #333333;
+    color: #333333;
     line-height: 1;
     font-family: "Noto Sans JP", "ヒラギノ角ゴ Pro W3", "Hiragino Kaku Gothic Pro", Meiryo, Osaka, "MS PGothic", sans-serif;
     letter-spacing: 1px;
@@ -149,7 +221,7 @@ body {
 }
 
 .header .logo img {
-    width: 140px;
+    width: 180px;
     vertical-align: bottom;
 }
 
@@ -254,7 +326,7 @@ body {
     margin: -1px;
     overflow: hidden;
     clip-path: inset(0);
-    clip: rect(0,0,0,0);
+    clip: rect(0, 0, 0, 0);
     white-space: nowrap;
     border: 0;
 }
@@ -300,7 +372,7 @@ body {
 
 .sec02 .speech-bubble-top {
     background: #19337f;
-    padding: 8em 3em 0em;
+    padding: 5em 3em 3em;
 }
 
 .sec02 .speech-bubble-title {
@@ -332,7 +404,7 @@ body {
     height: 100%;
 }
 
-.sec02 .banner-list li + li {
+.sec02 .banner-list li+li {
     margin-top: 30px;
 }
 
@@ -378,7 +450,8 @@ body {
 .access-map .heading {
     position: relative;
     font-size: min(6vw, 14px);
-    padding: 5px 8px 8px 20px; /*--- paddingやmarginは親要素にfont-size:min(6vw, px);などとして、emを使うのが望ましい? ---*/
+    padding: 5px 8px 8px 20px;
+    /*--- paddingやmarginは親要素にfont-size:min(6vw, px);などとして、emを使うのが望ましい? ---*/
     margin-bottom: 16px;
 }
 
@@ -487,7 +560,8 @@ body {
 
 /*reCAPTHA位置移動*/
 .grecaptcha-badge {
-    bottom: min(14vw, 16vh) !important; /*--- ctaとかぶらないようにメディアクエリで調整必要!! ---*/
+    bottom: min(14vw, 16vh) !important;
+    /*--- ctaとかぶらないようにメディアクエリで調整必要!! ---*/
 }
 
 
@@ -509,7 +583,8 @@ body {
     background-color: #0693e3;
     margin-top: 5px;
     border-radius: 2px;
-    transition: transform 0.3s ease, opacity 0.3s ease; /*一個目の値を省略するとallと指定したことになる*/
+    transition: transform 0.3s ease, opacity 0.3s ease;
+    /*一個目の値を省略するとallと指定したことになる*/
 }
 
 .header .hamburger.open span:nth-child(1) {
@@ -559,6 +634,7 @@ body {
     font-size: 18px;
     color: #333;
 }
+
 /*----- スマホのヘッダーボタン(ナビゲーション)のアニメーション END -----*/
 
 
@@ -611,17 +687,17 @@ body {
         right: auto;
         top: auto;
     }
-    
+
     .header .global-nav ul {
         display: flex;
         justify-content: flex-end;
         margin-right: 20px;
     }
-    
+
     .header .global-nav li {
         border-bottom: none;
     }
-    
+
     .header .global-nav li+li {
         padding-left: 30px;
     }
@@ -641,7 +717,8 @@ body {
 
 
     .sec02 {
-        margin-top: 130px; /* min(vw, px)で書き換える */
+        margin-top: 130px;
+        /* min(vw, px)で書き換える */
     }
 
     .sec02 .inner {
@@ -659,7 +736,7 @@ body {
         margin: 0 auto;
     }*/
 
-    .sec02 .banner-list li + li {
+    .sec02 .banner-list li+li {
         margin-top: 70px;
     }
 
@@ -678,7 +755,7 @@ body {
         padding-left: 5%;
         padding-right: 5%;
     }
- 
+
     .access-map-content {
         display: flex;
         gap: min(5vw, 3.2em);
@@ -701,8 +778,9 @@ body {
     }
 
     .access-map .heading {
-        font-size: min(4.25vw,20px);
-        padding: 0.3em 0.5em 0.5em 1.2em; /* 自分のfont-sizeによって余白が自動的に調整される!! */
+        font-size: min(4.25vw, 20px);
+        padding: 0.3em 0.5em 0.5em 1.2em;
+        /* 自分のfont-sizeによって余白が自動的に調整される!! */
         margin-bottom: 1em;
     }
 
@@ -749,13 +827,14 @@ body {
     .contact-form p {
         margin-bottom: 20px;
     }
+
     .contact-form textarea {
         margin-top: 1vw;
         width: 100%;
         height: 15vw;
     }
 
-    #wpcf7-f98-o1 > form > p:nth-child(6) > input {
+    #wpcf7-f98-o1>form>p:nth-child(6)>input {
         margin-top: 0;
         max-width: 300px;
         padding: 0;
@@ -770,7 +849,7 @@ body {
         padding: 70px;
         font-size: 5vw;
     }
- 
+
     .site-footer .site-info small {
         font-size: 1.2vw;
     }
@@ -784,10 +863,3 @@ body {
         height: 23em;
     }
 }
-
-
-
-
-
-
-
