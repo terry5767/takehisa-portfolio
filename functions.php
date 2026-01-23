@@ -50,6 +50,21 @@ function enqueue_scripts() {
         );
     }
 
+    // スマート枕LP専用スタイル
+    if ( is_page_template('page-smart-pillow.php') || is_page('smart-pillow') ) {
+        wp_enqueue_style(
+            'smart-pillow-style',
+            get_template_directory_uri() . '/assets/smart-pillow/css/style.css',
+        );
+        wp_enqueue_script(
+            'smart-pillow-script',
+            get_template_directory_uri() . '/assets/smart-pillow/js/script.js',
+            array(), 
+            '1.0.0',
+            true
+        );
+    }
+
     // 親ページと子ページをまとめて条件分岐する場合
     // global $post;
     // $ancestor_id = $post->post_parent;
