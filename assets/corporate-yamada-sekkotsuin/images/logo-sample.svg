@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 60" width="320" height="60">
+  <defs>
+    <style>
+      @import url('https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@700&amp;display=swap');
+    </style>
+  </defs>
+  <!-- Symbol Icon (Left) -->
+  <g fill="#19337f">
+      <!-- Stylized medical cross / flower abstract shape -->
+      <circle cx="30" cy="30" r="26" fill="none" stroke="#19337f" stroke-width="4"/>
+      <path d="M30 14 V46 M14 30 H46" stroke="#19337f" stroke-width="6" stroke-linecap="round"/>
+      <circle cx="30" cy="30" r="4" fill="#ffffff"/>
+  </g>
+  
+  <!-- Text (Right) -->
+  <text x="70" y="50%" dominant-baseline="central" font-family="'Noto Sans JP', sans-serif" font-weight="700" font-size="30" fill="#19337f" letter-spacing="0.05em">
+    サンプル接骨院
+  </text>
+</svg>

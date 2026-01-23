@@ -2,7 +2,7 @@
 function portfolio_setup() {
     register_nav_menus(
         [
-            // 山田接骨院のヘッダーメニュー用ナビゲーションメニュー
+            // サンプル接骨院のヘッダーメニュー用ナビゲーションメニュー
             'header-nav' => 'ヘッダーナビゲーション',
         ]
     ); 
@@ -10,12 +10,12 @@ function portfolio_setup() {
 add_action('after_setup_theme', 'portfolio_setup');
 
 
-// 山田接骨院用widgetエリア
+// サンプル接骨院用widgetエリア
 function corporate_yamada_sekkotsuin_widgets_init() {
     register_sidebar( [
-        'name'          => 'コーポレートサイト山田接骨院のフッター',
+        'name'          => 'コーポレートサイトサンプル接骨院のフッター',
         'id'            => 'footer-yamada',
-        'description'   => 'コーポレートサイト山田接骨院のフッターに表示するウィジェットを追加します。',
+        'description'   => 'コーポレートサイトサンプル接骨院のフッターに表示するウィジェットを追加します。',
         'before_widget' => '<sectiom id="%1$s" class="widget %2$s">',
         'after_widget'  => '</section>',
         'before_title'  => '<h2 class="widget-title">',
@@ -23,7 +23,7 @@ function corporate_yamada_sekkotsuin_widgets_init() {
     ]);
 
     register_sidebar( [
-        'name'          => '山田接骨院のアクセスマップ',
+        'name'          => 'サンプル接骨院のアクセスマップ',
         'id'            => 'access-map-yamada',
         'description'   => 'アクセスマップコンテンツ用のウィジェットエリア。mapの埋め込みに使用します。',
         'before_widget' => '<section id="%1$s" class="widget %2$s access-map-widget">',
@@ -42,7 +42,7 @@ function enqueue_scripts() {
         get_template_directory_uri() . '/style.css'
     );
 
-    // 山田接骨院専用ページスタイル
+    // サンプル接骨院専用ページスタイル
     if ( is_page('corporate-yamada-sekkotsuin') ) {
         wp_enqueue_style(
             'corporate-yamada-style',

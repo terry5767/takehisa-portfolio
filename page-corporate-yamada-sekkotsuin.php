@@ -30,7 +30,7 @@
             height="844"
             loading="eager"
             fetchpriority="high"
-            alt="山田接骨院のキービジュアル"
+            alt="サンプル接骨院のキービジュアル"
         />
     </picture>
 </section><!-- /.key-visual -->
@@ -47,7 +47,7 @@
     <!--<div class="speech-bubble-sp sp-only">
         <img 
             src="<?php echo esc_url(get_theme_file_uri('/assets/corporate-yamada-sekkotsuin/images/speech-bubble.svg')); ?>"
-            alt="山田接骨院の施術-吹き出し見出し"
+            alt="サンプル接骨院の施術-吹き出し見出し"
         />
     </div>-->
 
@@ -55,7 +55,7 @@
         <figure>
             <img
                 src="<?php echo esc_url(get_theme_file_uri('/assets/corporate-yamada-sekkotsuin/images/recomend-icon.webp')); ?>"
-                alt="山田接骨院の施術"
+                alt="サンプル接骨院の施術"
             />
         </figure>
     </div><!-- /.speech-bubble-recommend -->
@@ -65,8 +65,8 @@
             <div class="speech-bubble-title">
                 <figure>
                     <img
-                        src="<?php echo esc_url(get_theme_file_uri('/assets/corporate-yamada-sekkotsuin/images/treatment-text.webp')); ?>"
-                        alt="山田接骨院の施術"
+                        src="<?php echo esc_url(get_theme_file_uri('/assets/corporate-yamada-sekkotsuin/images/treatment-text-sample.svg')); ?>"
+                        alt="サンプル接骨院の施術"
                     />
                 </figure>
             </div>
@@ -76,7 +76,7 @@
             <figure>
                 <img
                     src="<?php echo esc_url(get_theme_file_uri('/assets/corporate-yamada-sekkotsuin/images/msg-bubble-under.webp')); ?>"
-                    alt="山田接骨院の施術"
+                    alt="サンプル接骨院の施術"
                 />
             </figure>
         </div><!-- /.speech-bubble-bottom -->
@@ -105,7 +105,7 @@
             </li>
             <li>
                 <img 
-                    src="<?php echo esc_url(get_theme_file_uri('/assets/corporate-yamada-sekkotsuin/images/banner-03.webp')); ?>"
+                    src="<?php echo esc_url(get_theme_file_uri('/assets/corporate-yamada-sekkotsuin/images/banner-03-marumaru.png')); ?>"
                     width="750"
                     height="448"
                     alt="初めての方限定-バナー3"

@@ -35,7 +35,7 @@
         <div class="inner">
             <a href="https://takehisa-portfolio.com/works-corporate/corporate-yamada-sekkotsuin/">
                 <h1 class="logo">
-                    <img src="<?php echo esc_url( get_theme_file_uri('/assets/corporate-yamada-sekkotsuin/images/logo.svg') ); ?>" alt="山田接骨院のロゴ">
+                    <img src="<?php echo esc_url( get_theme_file_uri('/assets/corporate-yamada-sekkotsuin/images/logo-sample.svg') ); ?>" alt="サンプル接骨院">
                 </h1>
             </a>
 
