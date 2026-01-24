@@ -89,6 +89,21 @@ function enqueue_scripts() {
         );
     }
 
+    // フロントページ（アーカイブ）専用スタイル・スクリプト
+    if ( is_front_page() || is_home() ) {
+        wp_enqueue_style(
+            'front-page-style',
+            get_template_directory_uri() . '/assets/front-page/css/style.css',
+        );
+        wp_enqueue_script(
+            'front-page-script',
+            get_template_directory_uri() . '/assets/front-page/js/script.js',
+            array(), 
+            '1.0.0',
+            true
+        );
+    }
+
     // 親ページと子ページをまとめて条件分岐する場合
     // global $post;
     // $ancestor_id = $post->post_parent;
