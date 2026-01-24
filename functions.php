@@ -81,6 +81,14 @@ function enqueue_scripts() {
         );
     }
 
+    // バウハウススピーカーLP専用スタイル
+    if ( is_page_template('page-bauhaus-smart-speaker.php') || is_page('bauhaus-smart-speaker') ) {
+        wp_enqueue_style(
+            'bauhaus-smart-speaker-style',
+            get_template_directory_uri() . '/assets/bauhaus-smart-speaker/css/style.css',
+        );
+    }
+
     // 親ページと子ページをまとめて条件分岐する場合
     // global $post;
     // $ancestor_id = $post->post_parent;
