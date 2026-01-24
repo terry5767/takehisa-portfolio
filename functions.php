@@ -73,6 +73,14 @@ function enqueue_scripts() {
         );
     }
 
+    // スマートアロマLP専用スタイル
+    if ( is_page_template('page-smart-aroma.php') || is_page('smart-aroma') ) {
+        wp_enqueue_style(
+            'smart-aroma-style',
+            get_template_directory_uri() . '/assets/smart-aroma/css/style.css',
+        );
+    }
+
     // 親ページと子ページをまとめて条件分岐する場合
     // global $post;
     // $ancestor_id = $post->post_parent;
